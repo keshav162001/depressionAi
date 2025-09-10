@@ -1,0 +1,3 @@
+path : pushd D:\depression-Classification-Model-Main
+
+run command : python app.python
